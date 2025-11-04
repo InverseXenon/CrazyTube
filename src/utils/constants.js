@@ -1,4 +1,4 @@
-const GOOGLE_API_KEY="AIzaSyAOXJSgFSUAsCkngVSkQkVX0RoBUgFPqVs"
+const GOOGLE_API_KEY = import.meta.env.VITE_YOUTUBE_API_KEY;
 
 export const LIVE_CHAT_COUNT = 25
 
